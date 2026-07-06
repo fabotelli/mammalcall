@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "title": "MammalCall",
+  "description": "Learn to identify mammals by their vocalizations.",
+  "assets": {
+    "audioDir": "assets/audio",
+    "imageDir": "assets/images",
+    "audioExt": "mp3",
+    "imageExt": "jpg"
+  },
+  "packs": [
+    {
+      "id": "north_american",
+      "name": "North American Mammals",
+      "emoji": "🌲",
+      "species": [
+        { "id": "gray_wolf",   "commonName": "Gray Wolf",   "scientificName": "Canis lupus",          "audio": "gray_wolf.mp3",   "image": "gray_wolf.jpg",   "emoji": "🐺", "fact": "A wolf howl can carry up to 10 miles across open tundra.",                 "difficulty": 1 },
+        { "id": "coyote",      "commonName": "Coyote",       "scientificName": "Canis latrans",        "audio": "coyote.mp3",      "image": "coyote.jpg",      "emoji": "🦊", "fact": "Coyotes yip-howl in choruses that make two animals sound like a dozen.",  "difficulty": 2 },
+        { "id": "elk",         "commonName": "Elk",          "scientificName": "Cervus canadensis",    "audio": "elk.mp3",         "image": "elk.jpg",         "emoji": "🦌", "fact": "A bull elk's bugle rises to a high whistle, then drops to grunts.",         "difficulty": 1 },
+        { "id": "moose",       "commonName": "Moose",        "scientificName": "Alces alces",          "audio": "moose.mp3",       "image": "moose.jpg",       "emoji": "🫎", "fact": "Cow moose make a long moaning wail to call mates in the rut.",             "difficulty": 2 },
+        { "id": "bobcat",      "commonName": "Bobcat",       "scientificName": "Lynx rufus",           "audio": "bobcat.mp3",      "image": "bobcat.jpg",      "emoji": "🐈", "fact": "Bobcat mating calls sound like a screaming, yowling housecat.",            "difficulty": 3 },
+        { "id": "raccoon",     "commonName": "Raccoon",      "scientificName": "Procyon lotor",        "audio": "raccoon.mp3",     "image": "raccoon.jpg",     "emoji": "🦝", "fact": "Raccoons make over 50 sounds, including a bird-like trill.",               "difficulty": 3 },
+        { "id": "red_fox",     "commonName": "Red Fox",      "scientificName": "Vulpes vulpes",        "audio": "red_fox.mp3",     "image": "red_fox.jpg",     "emoji": "🦊", "fact": "The red fox's eerie 'vixen scream' is a night-time mating call.",          "difficulty": 2 },
+        { "id": "beaver",      "commonName": "Beaver",       "scientificName": "Castor canadensis",    "audio": "beaver.mp3",      "image": "beaver.jpg",      "emoji": "🦫", "fact": "Beavers slap the water with their tails as an alarm you can hear far off.", "difficulty": 3 },
+        { "id": "black_bear",  "commonName": "Black Bear",   "scientificName": "Ursus americanus",     "audio": "black_bear.mp3",  "image": "black_bear.jpg",  "emoji": "🐻", "fact": "Black bears huff and jaw-pop when nervous, and hum when content.",         "difficulty": 2 },
+        { "id": "prairie_dog", "commonName": "Prairie Dog",  "scientificName": "Cynomys ludovicianus", "audio": "prairie_dog.mp3", "image": "prairie_dog.jpg", "emoji": "🐿️", "fact": "Prairie dog barks encode the size, color, and speed of a predator.",       "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "african_savanna",
+      "name": "African Savanna",
+      "emoji": "🌍",
+      "species": [
+        { "id": "lion",           "commonName": "Lion",          "scientificName": "Panthera leo",         "audio": "lion.mp3",           "image": "lion.jpg",           "emoji": "🦁", "fact": "A lion's roar reaches 114 decibels and travels five miles.",             "difficulty": 1 },
+        { "id": "spotted_hyena",  "commonName": "Spotted Hyena", "scientificName": "Crocuta crocuta",      "audio": "spotted_hyena.mp3",  "image": "spotted_hyena.jpg",  "emoji": "🐆", "fact": "The hyena's 'laugh' signals stress or excitement, not amusement.",       "difficulty": 2 },
+        { "id": "elephant",       "commonName": "African Elephant","scientificName": "Loxodonta africana", "audio": "elephant.mp3",       "image": "elephant.jpg",       "emoji": "🐘", "fact": "Elephants rumble in infrasound below human hearing to talk for miles.",  "difficulty": 1 },
+        { "id": "plains_zebra",   "commonName": "Plains Zebra",  "scientificName": "Equus quagga",         "audio": "plains_zebra.mp3",   "image": "plains_zebra.jpg",   "emoji": "🦓", "fact": "Zebras bark a sharp 'kwa-ha' contact call that names the species quagga.","difficulty": 2 },
+        { "id": "vervet_monkey",  "commonName": "Vervet Monkey", "scientificName": "Chlorocebus pygerythrus","audio": "vervet_monkey.mp3","image": "vervet_monkey.jpg", "emoji": "🐒", "fact": "Vervets use different alarm calls for leopards, eagles, and snakes.",     "difficulty": 3 },
+        { "id": "hippopotamus",   "commonName": "Hippopotamus",  "scientificName": "Hippopotamus amphibius","audio": "hippopotamus.mp3",  "image": "hippopotamus.jpg",   "emoji": "🦛", "fact": "The hippo's honking 'wheeze-honk' can be made above and below water.",   "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "emoji": "🌊",
+      "species": [
+        { "id": "humpback_whale", "commonName": "Humpback Whale","scientificName": "Megaptera novaeangliae","audio": "humpback_whale.mp3","image": "humpback_whale.jpg","emoji": "🐋", "fact": "Male humpbacks sing structured songs that whole populations update yearly.","difficulty": 1 },
+        { "id": "orca",           "commonName": "Orca",          "scientificName": "Orcinus orca",         "audio": "orca.mp3",           "image": "orca.jpg",           "emoji": "🐬", "fact": "Each orca pod has its own dialect of calls passed down like family accents.","difficulty": 2 },
+        { "id": "elephant_seal",  "commonName": "Northern Elephant Seal","scientificName": "Mirounga angustirostris","audio": "elephant_seal.mp3","image": "elephant_seal.jpg","emoji": "🦭", "fact": "Males clap out loud drumming calls to warn rivals off their beach.",     "difficulty": 2 },
+        { "id": "sea_lion",       "commonName": "California Sea Lion","scientificName": "Zalophus californianus","audio": "sea_lion.mp3",  "image": "sea_lion.jpg",       "emoji": "🦭", "fact": "The classic 'bark' of a pier is a male sea lion holding territory.",     "difficulty": 1 },
+        { "id": "grey_seal",      "commonName": "Grey Seal",     "scientificName": "Halichoerus grypus",   "audio": "grey_seal.mp3",      "image": "grey_seal.jpg",      "emoji": "🦭", "fact": "Grey seals moan eerie underwater songs through the breeding season.",     "difficulty": 3 }
+      ]
+    }
+  ]
+}

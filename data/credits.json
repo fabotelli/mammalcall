@@ -1,0 +1,170 @@
+{
+  "red_fox": {
+    "commonName": "Red Fox",
+    "source": "Wikimedia Commons",
+    "file": "File:Vulpes vulpes, at Henclová, Slovakia XC108315.mp3",
+    "author": "Alexander Kurthy",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes,_at_Henclov%C3%A1,_Slovakia_XC108315.mp3"
+  },
+  "vervet_monkey": {
+    "commonName": "Vervet Monkey",
+    "source": "Wikimedia Commons",
+    "file": "File:Chlorocebus pygerythrus cloetei, roep, 1 min 5 s, Spitskop, a.mp3",
+    "author": "JMK",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chlorocebus_pygerythrus_cloetei,_roep,_1_min_5_s,_Spitskop,_a.mp3"
+  },
+  "gray_wolf": {
+    "commonName": "Gray Wolf",
+    "source": "Wikimedia Commons",
+    "file": "File:A dog making noises and barking.flac",
+    "author": "Amada44",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:A_dog_making_noises_and_barking.flac"
+  },
+  "beaver": {
+    "commonName": "Beaver",
+    "source": "Wikimedia Commons",
+    "file": "File:Sonus naturalis - Soundscape XC416434.mp3",
+    "author": "Alvaro Ortiz Troncoso",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sonus_naturalis_-_Soundscape_XC416434.mp3"
+  },
+  "black_bear": {
+    "commonName": "Black Bear",
+    "source": "Wikimedia Commons",
+    "file": "File:Poecile atricapillus - Black-capped Chickadee XC77884.mp3",
+    "author": "Jonathon Jongsma",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Poecile_atricapillus_-_Black-capped_Chickadee_XC77884.mp3"
+  },
+  "lion": {
+    "commonName": "Lion",
+    "source": "Wikimedia Commons",
+    "file": "File:Lionroar.wav",
+    "author": "Jonathan Growcott, Alex Lobora, Andrew Markham, Charlotte E. Searle, Johan Wahlström, Matthew Wijers, Benno I. Simmons",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lionroar.wav"
+  },
+  "coyote": {
+    "commonName": "Coyote",
+    "source": "iNaturalist",
+    "author": "Bruno Drolet",
+    "license": "CC-BY-NC",
+    "url": "https://www.inaturalist.org/observations/91773918",
+    "attribution": "(c) Bruno Drolet, some rights reserved (CC BY-NC)"
+  },
+  "elk": {
+    "commonName": "Elk",
+    "source": "iNaturalist",
+    "author": "Matthew StClair",
+    "license": "CC-BY-NC",
+    "url": "https://www.inaturalist.org/observations/243701267",
+    "attribution": "(c) Matthew StClair, some rights reserved (CC BY-NC)"
+  },
+  "moose": {
+    "commonName": "Moose",
+    "source": "iNaturalist",
+    "author": "Andrew Pauly",
+    "license": "CC-BY-NC",
+    "url": "https://www.inaturalist.org/observations/247417370",
+    "attribution": "(c) Andrew Pauly, some rights reserved (CC BY-NC)"
+  },
+  "bobcat": {
+    "commonName": "Bobcat",
+    "source": "iNaturalist",
+    "author": "Jim Falconer",
+    "license": "CC-BY-NC",
+    "url": "https://www.inaturalist.org/observations/256634075",
+    "attribution": "(c) Jim Falconer, some rights reserved (CC BY-NC)"
+  },
+  "prairie_dog": {
+    "commonName": "Prairie Dog",
+    "source": "iNaturalist",
+    "author": "Karim Gharbi",
+    "license": "CC-BY-NC",
+    "url": "https://www.inaturalist.org/observations/151539633",
+    "attribution": "(c) Karim Gharbi, some rights reserved (CC BY-NC)"
+  },
+  "spotted_hyena": {
+    "commonName": "Spotted Hyena",
+    "source": "iNaturalist",
+    "author": "Jérémy Calvo",
+    "license": "CC-BY-NC",
+    "url": "https://www.inaturalist.org/observations/317555719",
+    "attribution": "(c) Jérémy Calvo, some rights reserved (CC BY-NC)"
+  },
+  "elephant": {
+    "commonName": "African Elephant",
+    "source": "iNaturalist",
+    "author": "Tuoichen",
+    "license": "CC-BY",
+    "url": "https://www.inaturalist.org/observations/48825579",
+    "attribution": "(c) Tuoichen, some rights reserved (CC BY)"
+  },
+  "plains_zebra": {
+    "commonName": "Plains Zebra",
+    "source": "iNaturalist",
+    "author": "Dewald du Plessis",
+    "license": "CC-BY-NC",
+    "url": "https://www.inaturalist.org/observations/63153532",
+    "attribution": "(c) Dewald du Plessis, some rights reserved (CC BY-NC)"
+  },
+  "hippopotamus": {
+    "commonName": "Hippopotamus",
+    "source": "iNaturalist",
+    "author": "Tuoichen",
+    "license": "CC-BY",
+    "url": "https://www.inaturalist.org/observations/47189274",
+    "attribution": "(c) Tuoichen, some rights reserved (CC BY)"
+  },
+  "humpback_whale": {
+    "commonName": "Humpback Whale",
+    "source": "iNaturalist",
+    "author": "Paritosh A",
+    "license": "CC-BY-NC",
+    "url": "https://www.inaturalist.org/observations/61132817",
+    "attribution": "(c) Paritosh A, some rights reserved (CC BY-NC)"
+  },
+  "orca": {
+    "commonName": "Orca",
+    "source": "iNaturalist",
+    "author": "steve b",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/observations/163442616",
+    "attribution": "no rights reserved"
+  },
+  "sea_lion": {
+    "commonName": "California Sea Lion",
+    "source": "iNaturalist",
+    "author": "lyvisky",
+    "license": "CC-BY-NC",
+    "url": "https://www.inaturalist.org/observations/263223153",
+    "attribution": "(c) lyvisky, some rights reserved (CC BY-NC)"
+  },
+  "raccoon": {
+    "commonName": "Raccoon",
+    "source": "iNaturalist",
+    "author": "V. R.",
+    "license": "CC-BY-NC-SA",
+    "url": "https://www.inaturalist.org/observations/167557235",
+    "attribution": "(c) V. R., some rights reserved (CC BY-NC-SA)"
+  },
+  "elephant_seal": {
+    "commonName": "Northern Elephant Seal",
+    "source": "iNaturalist",
+    "author": "Dawn Ellner",
+    "license": "CC-BY",
+    "url": "https://www.inaturalist.org/observations/70469712",
+    "attribution": "(c) Dawn Ellner, some rights reserved (CC BY)"
+  },
+  "grey_seal": {
+    "commonName": "Grey Seal",
+    "source": "iNaturalist",
+    "author": "Nathaniel Sharp",
+    "license": "CC-BY-NC",
+    "url": "https://www.inaturalist.org/observations/51095337",
+    "attribution": "(c) Nathaniel Sharp, some rights reserved (CC BY-NC)"
+  }
+}

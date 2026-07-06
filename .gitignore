@@ -1,0 +1,13 @@
+# Runtime
+server.log
+*.log
+
+# Dev smoke-test screenshots (regenerable)
+_smoke/
+
+# Transcode temp files from the audio fetchers
+assets/audio/_*.src
+
+# OS / editor cruft
+.DS_Store
+*.swp

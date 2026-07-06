@@ -81,6 +81,10 @@ main { max-width: 640px; margin: 0 auto; padding: 1rem; }
   transition: filter .6s ease;
 }
 
+/* Call replay bar */
+.call-bar { display: flex; justify-content: center; margin: -.3rem 0 1rem; }
+.call-btn { padding: .55rem 1rem; font-size: .95rem; }
+
 /* Question card */
 .q-card {
   background: linear-gradient(160deg, var(--card), var(--card-2));

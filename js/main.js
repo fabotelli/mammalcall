@@ -50,6 +50,15 @@ function bindChrome() {
     });
   });
   document.querySelector('#start-btn').addEventListener('click', startRound);
+  document.querySelector('#call-btn').addEventListener('click', playCall);
+}
+
+// Play the mystery animal's call. Safe to call from a click / from startRound
+// (which itself runs inside the Start button's click), so the audio context
+// unlocks. Returns quietly if there's no round yet.
+async function playCall() {
+  if (!state.round) return;
+  await audio.play(state.round.species, state.assets.audioDir);
 }
 
 function goHome() {
@@ -88,6 +97,7 @@ function startRound() {
   ui.setImageBlur(BLUR_STEPS[0]);
   ui.showScreen('game');
   renderStep();
+  playCall();   // play the call once up front as the first clue
 }
 
 function renderStep() {

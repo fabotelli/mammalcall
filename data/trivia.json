@@ -1,0 +1,129 @@
+{
+  "_note": "Per-species trivia for the deblur game. Each species has 4 questions. In every question the FIRST option is the correct one; the engine shuffles option order at runtime. Categories are shown as a chip. The final 'name the mammal' question is generated from commonNames at runtime, not stored here.",
+  "gray_wolf": [
+    { "c": "Diet", "q": "What does a gray wolf mainly eat?", "options": ["Large hoofed mammals like deer and elk", "Fruit and nuts", "Insects", "Only fish"] },
+    { "c": "Social", "q": "How do gray wolves usually live?", "options": ["In family packs led by a breeding pair", "Completely alone", "In herds of hundreds", "In the water"] },
+    { "c": "Range", "q": "On which continents do gray wolves live in the wild?", "options": ["North America, Europe and Asia", "Africa and Australia", "South America only", "Antarctica"] },
+    { "c": "Habitat", "q": "Which habitats do gray wolves use?", "options": ["Forests, tundra and grasslands", "Coral reefs", "Deep-sea trenches", "Tropical beaches"] }
+  ],
+  "coyote": [
+    { "c": "Diet", "q": "A coyote's diet is best described as…", "options": ["Opportunistic omnivore (rodents, rabbits, fruit)", "Strict herbivore", "Filter feeder", "Only large deer"] },
+    { "c": "Habitat", "q": "Which habitats have coyotes adapted to?", "options": ["From deserts and prairies to cities", "Only high mountain peaks", "Only rainforest", "Underwater"] },
+    { "c": "Range", "q": "Where are coyotes native to?", "options": ["North and Central America", "Africa", "Europe", "Australia"] },
+    { "c": "Behavior", "q": "How has the coyote's range changed recently?", "options": ["Expanded greatly across North America", "Gone extinct in the wild", "Shrunk to one island", "Not changed at all"] }
+  ],
+  "elk": [
+    { "c": "Diet", "q": "What do elk eat?", "options": ["Grasses, plants and tree bark", "Meat", "Fish", "Insects"] },
+    { "c": "Habitat", "q": "Where do elk typically live?", "options": ["Forests and mountain meadows", "The open ocean", "Sandy deserts", "Underground"] },
+    { "c": "Feature", "q": "What do male elk grow and shed each year?", "options": ["Antlers", "Permanent horns", "Tusks", "Quills"] },
+    { "c": "Social", "q": "How do elk usually live?", "options": ["In herds", "Strictly alone", "In mated pairs only", "In underground colonies"] }
+  ],
+  "moose": [
+    { "c": "Size", "q": "Among deer species, the moose is…", "options": ["The largest deer in the world", "The smallest deer", "Not a deer at all", "The size of a mouse"] },
+    { "c": "Habitat", "q": "Where are moose most at home?", "options": ["Northern forests near lakes and wetlands", "Sandy deserts", "Tropical beaches", "Grassy savanna"] },
+    { "c": "Diet", "q": "What do moose eat?", "options": ["Aquatic plants, shrubs and bark", "Zebras", "Fish", "Only seeds"] },
+    { "c": "Behavior", "q": "Moose are surprisingly good at…", "options": ["Swimming and diving for plants", "Flying", "Climbing tall trees", "Spinning webs"] }
+  ],
+  "bobcat": [
+    { "c": "Diet", "q": "What does a bobcat mainly hunt?", "options": ["Rabbits and small mammals", "Grass", "Elephants", "Only fish"] },
+    { "c": "Habitat", "q": "Where do bobcats live?", "options": ["Woods, swamps and deserts of North America", "Antarctic ice", "The open ocean", "Rainforest canopy only"] },
+    { "c": "Feature", "q": "The bobcat is named for its…", "options": ["Short 'bobbed' tail", "Very long tail", "Blue fur", "Ability to fly"] },
+    { "c": "Behavior", "q": "When are bobcats most active?", "options": ["Dawn and dusk", "Never", "Only midday", "Only in winter"] }
+  ],
+  "raccoon": [
+    { "c": "Feature", "q": "What facial marking is the raccoon known for?", "options": ["A black 'mask' around the eyes", "Blue stripes", "A single horn", "No fur at all"] },
+    { "c": "Diet", "q": "Raccoons are…", "options": ["Omnivores that eat almost anything", "Strict carnivores", "Only plant eaters", "Filter feeders"] },
+    { "c": "Behavior", "q": "Raccoons famously use their paws to…", "options": ["Feel, manipulate and 'wash' their food", "Dig tunnels for miles", "Build dams", "Weave nests"] },
+    { "c": "Habitat", "q": "Where do raccoons commonly live?", "options": ["Forests and increasingly in cities", "The deep ocean", "Only deserts", "Above the snow line"] }
+  ],
+  "red_fox": [
+    { "c": "Range", "q": "The red fox is…", "options": ["One of the most widespread wild carnivores on Earth", "Found on only one island", "Extinct in the wild", "Found only in Antarctica"] },
+    { "c": "Diet", "q": "What does a red fox eat?", "options": ["Rodents, birds, insects and fruit", "Only grass", "Only fish", "Large deer"] },
+    { "c": "Habitat", "q": "Where do red foxes live?", "options": ["Forests, farmland, tundra and cities", "Coral reefs", "The open ocean", "Only in caves"] },
+    { "c": "Feature", "q": "A distinctive red fox trait is its…", "options": ["Long bushy white-tipped tail", "Hard shell", "Feathered wings", "Webbed flippers"] }
+  ],
+  "beaver": [
+    { "c": "Behavior", "q": "Beavers are famous for…", "options": ["Building dams and lodges", "Flying south for winter", "Hunting in packs", "Spinning silk"] },
+    { "c": "Diet", "q": "What do beavers eat?", "options": ["Bark, leaves and aquatic plants", "Fish", "Small mammals", "Only insects"] },
+    { "c": "Feature", "q": "A beaver's flat, scaly tail helps it…", "options": ["Steer while swimming and slap warnings", "Fly", "Nothing at all", "Sing"] },
+    { "c": "Habitat", "q": "Where do beavers live?", "options": ["In and around rivers, streams and ponds", "In the desert", "On mountain peaks", "In the deep ocean"] }
+  ],
+  "black_bear": [
+    { "c": "Diet", "q": "The black bear's diet is mostly…", "options": ["Plants, berries, nuts and insects", "Only meat", "Only fish", "Only grass"] },
+    { "c": "Habitat", "q": "Where do black bears live?", "options": ["Forests across North America", "Antarctic ice", "The open ocean", "African savanna"] },
+    { "c": "Behavior", "q": "What do black bears do in winter?", "options": ["Enter a long dormancy / hibernation", "Migrate to Africa", "Hunt on the ice", "Lay eggs"] },
+    { "c": "Feature", "q": "Black bears are skilled at…", "options": ["Climbing trees", "Flying", "Breathing underwater", "Echolocation"] }
+  ],
+  "prairie_dog": [
+    { "c": "Habitat", "q": "Where do prairie dogs live?", "options": ["Grasslands of North America, in burrow 'towns'", "The ocean", "Rainforest treetops", "Arctic ice"] },
+    { "c": "Type", "q": "A prairie dog is actually a type of…", "options": ["Ground squirrel (a rodent)", "Dog", "Cat", "Bird"] },
+    { "c": "Behavior", "q": "Prairie dogs are known for complex…", "options": ["Alarm calls that warn of predators", "Dam building", "Web spinning", "Ocean migrations"] },
+    { "c": "Diet", "q": "What do prairie dogs eat?", "options": ["Grasses and seeds", "Fish", "Large mammals", "Only insects"] }
+  ],
+  "lion": [
+    { "c": "Social", "q": "Lions are unusual among cats because they…", "options": ["Live in social groups called prides", "Are completely solitary", "Live underwater", "Fly"] },
+    { "c": "Habitat", "q": "Where do most wild lions live today?", "options": ["Grasslands and savannas of Africa", "Rainforests of South America", "Arctic tundra", "Australian deserts"] },
+    { "c": "Diet", "q": "Lions primarily hunt…", "options": ["Large herbivores like zebra and wildebeest", "Fruit", "Insects", "Fish"] },
+    { "c": "Feature", "q": "What distinguishes many male lions?", "options": ["A thick mane", "Antlers", "A hard shell", "Stripes"] }
+  ],
+  "spotted_hyena": [
+    { "c": "Social", "q": "Spotted hyenas live in…", "options": ["Large clans led by females", "Total solitude", "Mated pairs only", "Underwater pods"] },
+    { "c": "Diet", "q": "Spotted hyenas are…", "options": ["Skilled hunters and scavengers", "Strict herbivores", "Filter feeders", "Insect-only eaters"] },
+    { "c": "Feature", "q": "Spotted hyenas have an extremely powerful…", "options": ["Bite that can crush bone", "Set of wings", "Venomous sting", "Electric shock"] },
+    { "c": "Habitat", "q": "Where do spotted hyenas live?", "options": ["Savannas and grasslands of Africa", "Arctic ice", "Rainforest canopy", "The open sea"] }
+  ],
+  "elephant": [
+    { "c": "Size", "q": "The African elephant is…", "options": ["The largest living land animal", "The smallest mammal", "A kind of fish", "Smaller than a dog"] },
+    { "c": "Diet", "q": "What do African elephants eat?", "options": ["Grasses, leaves, bark and fruit", "Meat", "Fish", "Insects"] },
+    { "c": "Feature", "q": "An elephant's trunk is used for…", "options": ["Breathing, smelling, grabbing and drinking", "Flying", "Only swimming", "Nothing"] },
+    { "c": "Social", "q": "Elephant herds are usually led by…", "options": ["An older female (the matriarch)", "The youngest calf", "A lone male", "No one"] }
+  ],
+  "plains_zebra": [
+    { "c": "Feature", "q": "Every one of these animals has…", "options": ["A unique pattern of black-and-white stripes", "Leopard-like spots", "Green fur", "No markings"] },
+    { "c": "Diet", "q": "These animals are…", "options": ["Grazers that eat mainly grass", "Meat eaters", "Fish eaters", "Insect eaters"] },
+    { "c": "Habitat", "q": "Where do they live?", "options": ["Grasslands and savannas of Africa", "Arctic ice", "Ocean reefs", "Mountain snowfields"] },
+    { "c": "Social", "q": "They typically live in…", "options": ["Herds, sometimes mixing with other grazers", "Total isolation", "Underground burrows", "Tree nests"] }
+  ],
+  "vervet_monkey": [
+    { "c": "Behavior", "q": "Vervet monkeys famously use…", "options": ["Different alarm calls for different predators", "Tools to build dams", "Echolocation", "Venom"] },
+    { "c": "Habitat", "q": "Where do vervet monkeys live?", "options": ["Savannas and woodlands of Africa", "Antarctic ice", "The deep ocean", "Only in Europe"] },
+    { "c": "Diet", "q": "Vervet monkeys mainly eat…", "options": ["Fruit, leaves and seeds", "Large mammals", "Only fish", "Only insects"] },
+    { "c": "Social", "q": "Vervet monkeys live in…", "options": ["Social troops", "Complete solitude", "Herds of thousands", "Mated pairs only"] }
+  ],
+  "hippopotamus": [
+    { "c": "Habitat", "q": "These animals spend most of the day…", "options": ["In rivers and lakes to stay cool", "Climbing trees", "In the desert", "Flying"] },
+    { "c": "Diet", "q": "What do they eat?", "options": ["Grass, grazed on land at night", "Fish", "Meat", "Seaweed"] },
+    { "c": "Danger", "q": "Despite their bulk, they are considered…", "options": ["Among Africa's most dangerous animals", "Harmless pets", "Tiny", "Extinct"] },
+    { "c": "Feature", "q": "They secrete a reddish fluid that acts as…", "options": ["A natural sunscreen", "Venom", "Glue", "Ink for camouflage"] }
+  ],
+  "humpback_whale": [
+    { "c": "Diet", "q": "Humpback whales feed mainly on…", "options": ["Tiny krill and small fish, filtered by baleen", "Large sharks", "Seaweed", "Coral"] },
+    { "c": "Behavior", "q": "Male humpbacks are famous for…", "options": ["Singing long, complex songs", "Building nests", "Digging burrows", "Flying"] },
+    { "c": "Migration", "q": "Humpback whales are known for…", "options": ["Very long seasonal migrations", "Never leaving one spot", "Living in freshwater lakes", "Living on land"] },
+    { "c": "Behavior", "q": "Which dramatic behavior do humpbacks perform?", "options": ["Breaching — leaping from the water", "Tree climbing", "Web spinning", "Burrowing"] }
+  ],
+  "orca": [
+    { "c": "Type", "q": "The orca is actually…", "options": ["The largest member of the dolphin family", "A type of shark", "A fish", "A seal"] },
+    { "c": "Social", "q": "Orcas live in…", "options": ["Tight family groups called pods", "Total solitude", "Herds on land", "Nests"] },
+    { "c": "Diet", "q": "Orcas hunt…", "options": ["Fish, seals and even other whales", "Grass", "Fruit", "Nothing — they filter feed"] },
+    { "c": "Behavior", "q": "Each orca pod has its own…", "options": ["Dialect of calls", "Written language", "Flag", "Nest"] }
+  ],
+  "sea_lion": [
+    { "c": "Habitat", "q": "California sea lions live along…", "options": ["The Pacific coast of North America", "The Sahara desert", "Arctic inland lakes", "The Amazon rainforest"] },
+    { "c": "Behavior", "q": "Sea lions are often seen…", "options": ["Barking and hauling out on rocks and docks", "Building dams", "Flying", "Climbing trees"] },
+    { "c": "Diet", "q": "What do sea lions eat?", "options": ["Fish and squid", "Grass", "Fruit", "Leaves"] },
+    { "c": "Feature", "q": "Unlike true seals, sea lions can…", "options": ["Rotate their hind flippers to 'walk' on land", "Fly", "Live in the desert", "Breathe underwater forever"] }
+  ],
+  "elephant_seal": [
+    { "c": "Feature", "q": "Males of this species are named for their…", "options": ["Large inflatable nose", "Elephant-like trunk", "Tusks", "Long ears"] },
+    { "c": "Behavior", "q": "These animals are record-setting…", "options": ["Deep divers, plunging hundreds of metres", "Tree climbers", "Fliers", "Web spinners"] },
+    { "c": "Habitat", "q": "They breed on…", "options": ["Beaches of the Pacific coast", "Arctic ice floes", "Desert dunes", "Mountain tops"] },
+    { "c": "Diet", "q": "What do they eat?", "options": ["Fish and squid caught on deep dives", "Grass", "Seaweed", "Insects"] }
+  ],
+  "grey_seal": [
+    { "c": "Habitat", "q": "Grey seals are found in…", "options": ["The cold North Atlantic Ocean", "Tropical deserts", "Jungle rivers", "Antarctica only"] },
+    { "c": "Diet", "q": "Grey seals mainly eat…", "options": ["Fish", "Grass", "Fruit", "Wood"] },
+    { "c": "Feature", "q": "Their scientific name means 'hook-nosed sea pig', for their…", "options": ["Long, distinctive snout", "Curly tail", "Spotted wings", "Antlers"] },
+    { "c": "Behavior", "q": "They gather on shore in large groups to…", "options": ["Breed and raise white-coated pups", "Build tree nests", "Hibernate underground", "Farm crops"] }
+  ]
+}

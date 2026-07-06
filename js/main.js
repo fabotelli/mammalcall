@@ -1,33 +1,42 @@
 // main.js
-// Wiring layer: loads the manifest, owns app state, and connects the engine,
-// audio, storage, and UI modules. This is the only module that imports all
-// the others, keeping the core logic decoupled.
+// Wiring layer for the deblur guessing game: loads data, owns the round state,
+// and connects game.js, audio.js and ui.js.
 
-import * as store from './storage.js';
 import * as audio from './audio.js';
 import * as ui from './ui.js';
-import { Game, MODES } from './engine.js';
-import { packProgress } from './spaced-repetition.js';
+import { DeblurGame, BLUR_STEPS } from './game.js';
+
+const WINS_KEY = 'mammalcall_wins';
+const ADVANCE_MS = 850;   // pause after a correct trivia answer before the next
 
 const state = {
   manifest: null,
   assets: null,
-  packsById: {},
-  progress: store.load(),
   game: null,
-  timer: null
+  round: null,
+  step: 0,
+  correct: 0,      // trivia questions answered correctly (drives the blur)
+  lastId: null,
+  wins: 0,
+  credits: null,
+  imageCredits: null,
 };
 
 async function boot() {
   ui.initScreens();
-  const res = await fetch('data/manifest.json');
-  state.manifest = await res.json();
+  const [mRes, tRes] = await Promise.all([
+    fetch('data/manifest.json'),
+    fetch('data/trivia.json'),
+  ]);
+  state.manifest = await mRes.json();
   state.assets = state.manifest.assets;
-  state.manifest.packs.forEach((p) => {
-    state.packsById[p.id] = p;
-    // Precompute image URLs onto species for the UI.
-    p.species.forEach((s) => { s._imageUrl = `${state.assets.imageDir}/${s.image}`; });
-  });
+  const trivia = await tRes.json();
+
+  state.manifest.packs.forEach((p) => p.species.forEach((s) => {
+    s._imageUrl = `${state.assets.imageDir}/${s.image}`;
+  }));
+  state.game = new DeblurGame(state.manifest, trivia);
+  state.wins = Number(localStorage.getItem(WINS_KEY) || 0);
 
   bindChrome();
   goHome();
@@ -36,149 +45,94 @@ async function boot() {
 function bindChrome() {
   document.querySelectorAll('[data-nav]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const nav = btn.dataset.nav;
-      if (nav === 'home') goHome();
-      else if (nav === 'stats') goStats();
-      else if (nav === 'credits') goCredits();
+      if (btn.dataset.nav === 'home') goHome();
+      else if (btn.dataset.nav === 'credits') goCredits();
     });
   });
-  document.querySelector('#reset-btn').addEventListener('click', () => {
-    if (confirm('Reset all MammalCall progress and high scores?')) {
-      state.progress = store.reset();
-      goStats();
-    }
-  });
+  document.querySelector('#start-btn').addEventListener('click', startRound);
 }
 
-const progressFor = (pack) => packProgress(pack.species.map((s) => s.id), state.progress.records);
-
 function goHome() {
-  stopTimer();
   audio.stop();
   ui.stopVisualizer();
-  ui.renderHome(state.manifest.packs, state.progress.records, progressFor, {
-    onStart: startGame
-  });
+  ui.setHomeStat(state.wins ? `🏆 ${state.wins} mammal${state.wins === 1 ? '' : 's'} identified` : '');
   ui.showScreen('home');
 }
 
-function goStats() {
-  stopTimer();
-  audio.stop();
-  ui.stopVisualizer();
-  ui.renderStats(
-    state.manifest.packs, state.progress.records, progressFor,
-    state.progress.totals, state.progress.highScores
-  );
-  ui.showScreen('stats');
-}
-
 async function goCredits() {
-  stopTimer();
   audio.stop();
   ui.stopVisualizer();
   const names = {};
   state.manifest.packs.forEach((p) => p.species.forEach((s) => { names[s.id] = s.commonName; }));
-  if (!state.credits) {
-    try {
-      const res = await fetch('data/credits.json');
-      state.credits = res.ok ? await res.json() : {};
-    } catch (e) { state.credits = {}; }
-  }
-  ui.renderCredits(state.credits, names);
+  if (!state.imageCredits) state.imageCredits = await loadJson('data/image_credits.json');
+  if (!state.credits) state.credits = await loadJson('data/credits.json');
+  ui.renderCredits('#image-credits-list', state.imageCredits, names);
+  ui.renderCredits('#audio-credits-list', state.credits, names);
   ui.showScreen('credits');
 }
 
-function startGame(packId, modeKey) {
-  const pack = state.packsById[packId];
-  const mode = MODES[modeKey];
-  state.game = new Game({
-    pack,
-    records: state.progress.records,
-    mode: modeKey,
-    onState: (snap) => ui.updateHud(snap, mode)
-  });
-  state.activePackId = packId;
+async function loadJson(path) {
+  try { const r = await fetch(path); return r.ok ? await r.json() : {}; }
+  catch (e) { return {}; }
+}
+
+// ---- Round flow -------------------------------------------------------------
+function startRound() {
+  audio.stop();
+  ui.stopVisualizer();
+  state.round = state.game.newRound(state.lastId);
+  state.lastId = state.round.species.id;
+  state.step = 0;
+  state.correct = 0;
+  ui.setImage(state.round.imageUrl);
+  ui.setImageBlur(BLUR_STEPS[0]);
   ui.showScreen('game');
-  ui.startVisualizer();
-  ui.setTimerLimit(mode.timeLimit || 8);
-  ui.updateHud(state.game.snapshot(), mode);
-
-  document.querySelector('#play-btn').onclick = () => playCurrent();
-  document.querySelector('#hint-btn').onclick = () => ui.showHint(state.game.current.species);
-  nextQuestion();
+  renderStep();
 }
 
-function nextQuestion() {
-  const mode = state.game.mode;
-  const q = state.game.nextQuestion();
-  ui.renderQuestion(q, mode, { onAnswer: submitAnswer });
-  ui.setTimer(mode.timed ? null : null);   // hidden until the call plays
-  playCurrent().then(() => {
-    if (mode.timed) startTimer();
-  });
+function renderStep() {
+  const q = state.round.questions[state.step];
+  ui.renderProgress(state.round.questions.length, state.step, state.step);
+  ui.renderQuestion(q, { onAnswer });
 }
 
-async function playCurrent() {
-  if (!state.game || !state.game.current) return;
-  const info = await audio.play(state.game.current.species, state.assets.audioDir);
-  const badge = document.querySelector('#synth-badge');
-  badge.classList.toggle('hidden', !info.synthetic);
-}
+function onAnswer(idx, tile) {
+  const q = state.round.questions[state.step];
+  const isFinal = state.step === state.round.questions.length - 1;
 
-function submitAnswer(chosenId) {
-  stopTimer();
-  const mode = state.game.mode;
-  const result = state.game.answer(chosenId);
-  if (!result) return;
-  finishRound(result, mode);
-}
-
-function finishRound(result, mode) {
-  ui.setTimer(null);
-  state.progress.totals.answered += 1;
-  if (result.correct) state.progress.totals.correct += 1;
-
-  // Challenge mode high score is tracked per pack.
-  if (mode.id === 'challenge') {
-    const snap = state.game.snapshot();
-    const prev = state.progress.highScores[state.activePackId] || 0;
-    if (snap.score > prev) state.progress.highScores[state.activePackId] = snap.score;
+  if (idx !== q.answer) {
+    ui.markWrong(tile);
+    ui.flashFeedback('Not quite — try another.', false);
+    return;
   }
-  store.save(state.progress);
 
-  const buttons = ui.revealAnswer(result, mode, result.correctSpecies.fact);
-  buttons.replayBtn.onclick = () => playCurrent();
-  buttons.nextBtn.onclick = () => nextQuestion();
+  ui.markCorrect(tile);
+
+  if (isFinal) {
+    win();
+    return;
+  }
+
+  // Correct trivia answer: sharpen the photo one step, then advance.
+  state.correct += 1;
+  ui.setImageBlur(BLUR_STEPS[state.correct]);
+  const nextIsFinal = state.step + 1 === state.round.questions.length - 1;
+  ui.flashFeedback(nextIsFinal ? 'Sharp enough — now name it!' : 'Correct — coming into focus!', true);
+  setTimeout(() => { state.step += 1; renderStep(); }, ADVANCE_MS);
 }
 
-// ---- Timer for challenge mode ----------------------------------------------
-function startTimer() {
-  const limit = state.game.mode.timeLimit || 8;
-  const start = performance.now();
-  stopTimer();
-  state.timer = requestAnimationFrame(function tick(now) {
-    const elapsed = (now - start) / 1000;
-    const frac = 1 - elapsed / limit;
-    if (frac <= 0) {
-      ui.setTimer(0);
-      onTimeout();
-      return;
-    }
-    ui.setTimer(frac);
-    state.timer = requestAnimationFrame(tick);
+function win() {
+  state.wins += 1;
+  localStorage.setItem(WINS_KEY, String(state.wins));
+  ui.showWin(state.round.species, state.round.imageUrl, {
+    onHear: hearCall,
+    onAgain: startRound,
   });
 }
 
-function stopTimer() {
-  if (state.timer) { cancelAnimationFrame(state.timer); state.timer = null; }
-}
-
-function onTimeout() {
-  stopTimer();
-  const mode = state.game.mode;
-  const result = state.game.timeout();
-  if (result) finishRound(result, mode);
+async function hearCall() {
+  const info = await audio.play(state.round.species, state.assets.audioDir);
+  if (!info.synthetic) ui.startVisualizer();
 }
 
 boot();

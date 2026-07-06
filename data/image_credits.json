@@ -1,0 +1,170 @@
+{
+  "gray_wolf": {
+    "commonName": "Gray Wolf",
+    "source": "Wikimedia Commons",
+    "file": "File:Canis lupus howling on glacial erratic.jpg",
+    "author": "Jim Peaco for NPS",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Canis_lupus_howling_on_glacial_erratic.jpg"
+  },
+  "coyote": {
+    "commonName": "Coyote",
+    "source": "Wikimedia Commons",
+    "file": "File:Coyote (Canis latrans), Museo del Desierto.jpg",
+    "author": "Juan Carlos Fonseca Mata",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Coyote_(Canis_latrans),_Museo_del_Desierto.jpg"
+  },
+  "elk": {
+    "commonName": "Elk",
+    "source": "Wikimedia Commons",
+    "file": "File:Cervus canadensis (North American elk) 1 (15725801161).jpg",
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cervus_canadensis_(North_American_elk)_1_(15725801161).jpg"
+  },
+  "moose": {
+    "commonName": "Moose",
+    "source": "Wikimedia Commons",
+    "file": "File:Male moose (Alces alces) in the winter. (23620fbd-1dd8-b71c-07b1-ad88b658914f).jpg",
+    "author": "NPS Photo",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Male_moose_(Alces_alces)_in_the_winter._(23620fbd-1dd8-b71c-07b1-ad88b658914f).jpg"
+  },
+  "bobcat": {
+    "commonName": "Bobcat",
+    "source": "Wikimedia Commons",
+    "file": "File:Bobcat. Lynx rufus - Flickr - gailhampshire.jpg",
+    "author": "gailhampshire from Cradley, Malvern, U.K",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bobcat._Lynx_rufus_-_Flickr_-_gailhampshire.jpg"
+  },
+  "raccoon": {
+    "commonName": "Raccoon",
+    "source": "Wikimedia Commons",
+    "file": "File:Raccoon (Procyon lotor) 2.jpg",
+    "author": "Darkone",
+    "license": "CC BY-SA 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Raccoon_(Procyon_lotor)_2.jpg"
+  },
+  "red_fox": {
+    "commonName": "Red Fox",
+    "source": "Wikimedia Commons",
+    "file": "File:Alaska Red Fox (Vulpes vulpes).jpg",
+    "author": "Gregory \"Slobirdr\" Smith",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Alaska_Red_Fox_(Vulpes_vulpes).jpg"
+  },
+  "beaver": {
+    "commonName": "Beaver",
+    "source": "Wikimedia Commons",
+    "file": "File:Castor canadensis MHNT.OST.3.jpg",
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Castor_canadensis_MHNT.OST.3.jpg"
+  },
+  "black_bear": {
+    "commonName": "Black Bear",
+    "source": "Wikimedia Commons",
+    "file": "File:American black bear (Ursus americanus) - Jasper National Park 04.jpg",
+    "author": "Thomas Fuhrmann",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:American_black_bear_(Ursus_americanus)_-_Jasper_National_Park_04.jpg"
+  },
+  "prairie_dog": {
+    "commonName": "Prairie Dog",
+    "source": "Wikimedia Commons",
+    "file": "File:Cynomys ludovicianus (black-tailed prairie dogs) (Wind Cave National Park, Black Hills, South Dakota, USA) 3.jpg",
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cynomys_ludovicianus_(black-tailed_prairie_dogs)_(Wind_Cave_National_Park,_Black_Hills,_South_Dakota,_USA)_3.jpg"
+  },
+  "lion": {
+    "commonName": "Lion",
+    "source": "Wikimedia Commons",
+    "file": "File:Kalahari lion (Panthera leo) male cub 4 months.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kalahari_lion_(Panthera_leo)_male_cub_4_months.jpg"
+  },
+  "spotted_hyena": {
+    "commonName": "Spotted Hyena",
+    "source": "Wikimedia Commons",
+    "file": "File:Serengeti National Park 06 - spotted hyena (Crocuta crocuta).jpg",
+    "author": "Thomas Fuhrmann",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Serengeti_National_Park_06_-_spotted_hyena_(Crocuta_crocuta).jpg"
+  },
+  "elephant": {
+    "commonName": "African Elephant",
+    "source": "Wikimedia Commons",
+    "file": "File:African elephant (Loxodonta africana) 2.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:African_elephant_(Loxodonta_africana)_2.jpg"
+  },
+  "plains_zebra": {
+    "commonName": "Plains Zebra",
+    "source": "Wikimedia Commons",
+    "file": "File:Plains Zebra (Equus quagga), stallion grazing.jpg",
+    "author": "Bernard DUPONT",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Plains_Zebra_(Equus_quagga),_stallion_grazing.jpg"
+  },
+  "vervet_monkey": {
+    "commonName": "Vervet Monkey",
+    "source": "Wikimedia Commons",
+    "file": "File:Vervet monkey (Chlorocebus pygerythrus).jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vervet_monkey_(Chlorocebus_pygerythrus).jpg"
+  },
+  "hippopotamus": {
+    "commonName": "Hippopotamus",
+    "source": "Wikimedia Commons",
+    "file": "File:Hipopótamo (Hippopotamus amphibius), parque nacional de Chobe, Botsuana, 2018-07-28, DD 82.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hipop%C3%B3tamo_(Hippopotamus_amphibius),_parque_nacional_de_Chobe,_Botsuana,_2018-07-28,_DD_82.jpg"
+  },
+  "humpback_whale": {
+    "commonName": "Humpback Whale",
+    "source": "Wikimedia Commons",
+    "file": "File:Humpback whale (Megaptera novaeangliae) Eyjafjordur diving 11 of 27.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Humpback_whale_(Megaptera_novaeangliae)_Eyjafjordur_diving_11_of_27.jpg"
+  },
+  "orca": {
+    "commonName": "Orca",
+    "source": "Wikimedia Commons",
+    "file": "File:A small pod of Killer Whales (Orcinus orca) amongst the bergs E of Hope bay & the Antarctic Peninsula. (25370346853).jpg",
+    "author": "Murray Foubister",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:A_small_pod_of_Killer_Whales_(Orcinus_orca)_amongst_the_bergs_E_of_Hope_bay_%26_the_Antarctic_Peninsula._(25370346853).jpg"
+  },
+  "elephant_seal": {
+    "commonName": "Northern Elephant Seal",
+    "source": "Wikimedia Commons",
+    "file": "File:Male Northern Elephant Seal (Mirounga angustirostris).jpg",
+    "author": "Franco Folini",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Male_Northern_Elephant_Seal_(Mirounga_angustirostris).jpg"
+  },
+  "sea_lion": {
+    "commonName": "California Sea Lion",
+    "source": "Wikimedia Commons",
+    "file": "File:Zalophus californianus (Otarie de Californie) - 407.jpg",
+    "author": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Zalophus_californianus_(Otarie_de_Californie)_-_407.jpg"
+  },
+  "grey_seal": {
+    "commonName": "Grey Seal",
+    "source": "Wikimedia Commons",
+    "file": "File:Grey Seal (Halichoerus grypus), Colvadale - geograph.org.uk - 5001155.jpg",
+    "author": "Mike Pennington",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Grey_Seal_(Halichoerus_grypus),_Colvadale_-_geograph.org.uk_-_5001155.jpg"
+  }
+}

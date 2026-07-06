@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#0f2417" />
-  <title>MammalCall — learn mammals by their calls</title>
+  <title>MammalCall — name that mammal</title>
   <link rel="stylesheet" href="css/styles.css" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>" />
 </head>
@@ -12,66 +12,65 @@
   <header class="topbar">
     <button class="brand" data-nav="home">🐾 MammalCall</button>
     <nav>
-      <button data-nav="home" class="nav-btn">Packs</button>
-      <button data-nav="stats" class="nav-btn">Stats</button>
+      <button data-nav="home" class="nav-btn">Play</button>
       <button data-nav="credits" class="nav-btn">Credits</button>
     </nav>
   </header>
 
   <main>
-    <!-- HOME / PACK SELECT -->
+    <!-- HOME -->
     <section id="screen-home" class="screen">
       <div class="hero">
-        <h1>Know them by their <span>call</span>.</h1>
-        <p>A listening game for mammal vocalizations. Pick a pack and a mode.</p>
+        <h1>Name that <span>mammal</span>.</h1>
+        <p>A blurry photo comes into focus one clue at a time. Answer four
+          questions right to sharpen the picture, then guess the animal to win.</p>
       </div>
-      <div id="pack-list" class="pack-list"></div>
-      <p class="modes-legend">
-        <strong>Learn</strong> 2 choices, hints, no score ·
-        <strong>Quiz</strong> 4 choices, scored streaks ·
-        <strong>Challenge</strong> 6 choices, timed, high score
-      </p>
+      <button id="start-btn" class="start-btn">Start a round ▸</button>
+      <p id="home-stat" class="home-stat"></p>
     </section>
 
     <!-- GAME -->
     <section id="screen-game" class="screen">
-      <div class="game-hud">
-        <span id="mode-label" class="pill"></span>
-        <div class="hud-stats">
-          <span id="hud-score" class="hud-item"><span class="lbl">Score</span> <span class="val">0</span></span>
-          <span id="hud-streak" class="hud-item">🔥 <span class="val">0</span></span>
-          <span id="hud-acc" class="hud-item">🎯 <span class="val">0%</span></span>
-        </div>
+      <div class="progress-dots" id="progress-dots"></div>
+
+      <div class="photo-frame">
+        <img id="mammal-img" class="mammal-img" alt="Mystery mammal" />
       </div>
 
-      <div class="player">
-        <div id="timer-ring" class="timer-ring hidden"><span class="timer-num"></span></div>
-        <canvas id="viz" class="viz"></canvas>
-        <div class="player-controls">
-          <button id="play-btn" class="play-btn" aria-label="Play call">▶</button>
-          <button id="hint-btn" class="hint-btn ghost hidden">💡 Hint</button>
-        </div>
-        <span id="synth-badge" class="synth-badge hidden">demo synth audio</span>
+      <div class="q-card">
+        <span id="q-cat" class="pill"></span>
+        <h2 id="q-text" class="q-text"></h2>
+        <div id="answer-tiles" class="answer-tiles"></div>
+        <div id="feedback" class="feedback hidden"></div>
       </div>
-
-      <div id="answer-tiles" class="answer-tiles"></div>
-      <div id="feedback" class="feedback hidden"></div>
     </section>
 
-    <!-- STATS -->
-    <section id="screen-stats" class="screen">
-      <h2>Your progress</h2>
-      <div id="overall-stats" class="overall-stats"></div>
-      <div id="species-progress"></div>
-      <button id="reset-btn" class="reset-btn">Reset all progress</button>
+    <!-- WIN -->
+    <section id="screen-win" class="screen">
+      <div class="photo-frame">
+        <img id="win-img" class="mammal-img" alt="" />
+      </div>
+      <div class="win-card">
+        <h2 id="win-name"></h2>
+        <p id="win-fact" class="win-fact"></p>
+        <div class="win-actions">
+          <button id="hear-btn" class="ghost">🔊 Hear its call</button>
+          <button id="again-btn" class="start-btn">Play again ▸</button>
+        </div>
+        <canvas id="viz" class="viz hidden"></canvas>
+      </div>
     </section>
 
     <!-- CREDITS -->
     <section id="screen-credits" class="screen">
-      <h2>Audio credits</h2>
-      <p class="credits-intro">Recordings are used under Creative Commons
-        licenses from the sources listed below. Thank you to the recordists.</p>
-      <div id="credits-list" class="credits-list"></div>
+      <h2>Credits</h2>
+      <p class="credits-intro">Photos and calls are used under Creative Commons
+        licenses from the sources below. Thank you to the photographers and
+        recordists.</p>
+      <h3 class="credits-head">Photos</h3>
+      <div id="image-credits-list" class="credits-list"></div>
+      <h3 class="credits-head">Calls</h3>
+      <div id="audio-credits-list" class="credits-list"></div>
     </section>
   </main>
 
